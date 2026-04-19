@@ -56,6 +56,12 @@ export default function RootLayout({
     return (
         <html lang="en">
             <head>
+                <link
+                    rel="icon"
+                    href="/logo.png"
+                    type="image/png"
+                    sizes="32x32"
+                />
                 <script
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{
